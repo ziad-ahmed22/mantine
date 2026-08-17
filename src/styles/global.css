@@ -1,0 +1,114 @@
+/* ==================================== */
+/* Classes */
+
+.overflow-hidden {
+  overflow: hidden;
+}
+.overflow-auto {
+  overflow: auto;
+}
+.cursor-pointer {
+  cursor: pointer;
+}
+.cursor-auto {
+  cursor: auto;
+}
+.cursor-not-allowed {
+  cursor: not-allowed;
+}
+
+/* ==================================== */
+/* Buttons */
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.5rem 1rem;
+  border-radius: 0.25rem;
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 1.5;
+  text-align: center;
+}
+
+/* ==================================== */
+/* Table */
+
+.table-filter-wrapper {
+  overflow: hidden;
+  max-height: 1000px;
+  opacity: 1;
+  transition:
+    max-height 0.4s ease,
+    opacity 0.3s ease;
+}
+
+.table-filter-wrapper.hidden {
+  max-height: 0;
+  opacity: 0;
+}
+
+/* ==================================== */
+/* Globals */
+
+::placeholder {
+  color: var(--mantine-color-gray-5) !important;
+}
+
+/* ==================================== */
+/* Forms */
+
+.mantine-input-label {
+  display: inline-block;
+  font-weight: 500;
+  overflow-wrap: break-word;
+  cursor: default;
+  -webkit-tap-highlight-color: transparent;
+  font-size: var(--input-label-size, var(--mantine-font-size-sm));
+}
+
+.mantine-input-astike {
+  color: var(--input-asterisk-color, var(--mantine-color-error));
+  margin-inline-start: 4px;
+}
+
+.mantine-input-description {
+  color: var(--mantine-color-dimmed);
+  font-size: var(
+    --input-description-size,
+    calc(var(--mantine-font-size-sm) - calc(0.125rem * var(--mantine-scale)))
+  );
+  margin-top: -1px;
+  margin-bottom: 2px;
+}
+
+.mantine-input-error {
+  color: var(--mantine-color-error);
+  font-size: var(
+    --input-error-size,
+    calc(var(--mantine-font-size-sm) - calc(0.125rem * var(--mantine-scale)))
+  );
+  margin-top: 3px;
+}
+
+.mantine-dropzone-input-error {
+  border-color: var(--mantine-color-error);
+  color: var(--mantine-color-error);
+}
+
+/* ==================================== */
+/* Animations */
+
+.animate-spin {
+  animation: spin 1s ease-in-out infinite;
+}
+
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}

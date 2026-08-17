@@ -1,0 +1,15 @@
+import CryptoJS from "crypto-js";
+
+const secretKey = import.meta.env.VITE_CRYPTO_SECRET_KEY;
+
+export const encryptData = (data: any) => {
+  return CryptoJS.AES.encrypt(JSON.stringify(data), secretKey).toString();
+};
+
+export const decryptData = (cipher: string): string => {
+  const bytes = CryptoJS.AES.decrypt(cipher, secretKey);
+
+  // console.log(bytes.toString(CryptoJS.enc.Utf8));
+
+  return JSON.parse(bytes.toString(CryptoJS.enc.Utf8));
+};
